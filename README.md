@@ -28,6 +28,7 @@ tests written in plain English that heal themselves when the UI changes.
 | Project | What it shows |
 |---|---|
 | [**ai-playwright-test-agent**](https://github.com/mayurmstr/ai-playwright-test-agent) | Plain-English browser tests. A rule parser and Claude turn each step into a stable Playwright action; self-healing locators, step cache, record mode, visual/API/a11y steps, HTML + JUnit reports. |
+| [**llm-eval-framework**](https://github.com/mayurmstr/llm-eval-framework) | Testing an AI feature like any other product: groundedness checks, LLM-as-judge with human calibration, prompt-injection and safety cases, prompt-version regression comparison, cost budgets and a CI quality gate. Python + pytest. |
 | [**playwright-typescript-framework**](https://github.com/mayurmstr/playwright-typescript-framework) | Playwright + TypeScript: page objects, typed fixtures, saved logins, API + visual + accessibility + mobile tests, 4-way sharded CI with merged reports on GitHub Pages. |
 | [**playwright-robot-ui-automation**](https://github.com/mayurmstr/playwright-robot-ui-automation) | Robot Framework + Browser library: keyword-driven layers, data-driven and API tests, Docker parallel runs, Allure reports, Robocop linting. |
 
