@@ -1,6 +1,6 @@
 # Hi, I'm Mayur 👋
 
-**SDET / Test Architect.** I design test automation frameworks and quality
+**Test Architect.** I design test automation frameworks and quality
 strategies for web applications, covering UI, API, visual and accessibility
 testing, all wired into CI/CD. Lately I've been building **AI-assisted testing**:
 tests written in plain English that heal themselves when the UI changes.
